@@ -1,0 +1,5 @@
+lab,image,condition,metric,value,reason
+Northbridge,IHC_NEG_02.tif,Negative,dab_area_pct,,valeur manquante
+Westhaven,IHC_TRT_03.tif,Treated,dab_area_pct,140.0,valeur invalide (hors 0-100 %)
+Northbridge,IHC_NEG_01.tif,Negative,dab_area_pct,0.0,doublon exact
+Westhaven,IHC_NEG_02.tif,Negative,dab_area_pct,0.0,doublon exact
